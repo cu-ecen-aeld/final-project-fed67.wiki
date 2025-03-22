@@ -18,3 +18,4 @@ TBD
 fed67
 
 # Schedule Page
+The project schedule is [here](https://github.com/users/fed67/projects/1) .
