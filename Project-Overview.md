@@ -1,5 +1,8 @@
 # Overview
 The Project is a control unit for a themperature sensor. 
+The sensor send the themperature data to a Raspberry Pi, which processes it and sends the data to an external device.
+The R
+
 The Project has the following architecture:
 ![Project Architecture drawio](https://github.com/user-attachments/assets/53045d79-9e91-48c0-9cfd-63eb37118312)
 
@@ -9,6 +12,9 @@ The Project has the following architecture:
 - Buildroot
 
 # Open Source Projects Used
+- Buidroot
+- Raspberry Pi
+- KUnit test framework
 
 # Previously Discussed Content
 TBD
@@ -19,6 +25,12 @@ TBD
 # Shared Material
 
 # Source Code Organization
+- /
+- buildroot
+- src/kernel-module
+- src/daemon
+- test/
+- host/src
 
 # Group Overview
 
