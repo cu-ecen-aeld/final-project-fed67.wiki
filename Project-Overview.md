@@ -25,6 +25,7 @@ TBD
 # Shared Material
 
 # Source Code Organization
+The project forlder has the following structure:
 - /
 - buildroot
 - src/kernel-module
