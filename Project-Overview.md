@@ -35,8 +35,10 @@ The project forlder has the following structure:
 - buildroot
 - src/kernel-module
 - src/daemon
-- test/
 - host/src
+- test/kernel-module
+- test/daemon
+
 
 # Group Overview
 
