@@ -1,11 +1,10 @@
 # Overview
 The Project is a control unit for a themperature sensor. 
 The sensor send the themperature data to a Raspberry Pi, which processes it and sends the data to an external device.
-The 
+The system uses a Linux kernel module to interface with the sensor. Then a daemon is used to trigger reading from the sensor, processes the data and sends the data to the host.
 
 
-
-The Project has the following architecture:
+The Project has the following **architecture**:
 ![Project Architecture drawio](https://github.com/user-attachments/assets/53045d79-9e91-48c0-9cfd-63eb37118312)
 
 
