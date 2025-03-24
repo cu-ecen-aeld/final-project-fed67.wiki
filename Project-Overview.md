@@ -4,6 +4,9 @@ The sensor send the themperature data to a Raspberry Pi, which processes it and 
 The system uses a Linux kernel module to interface with the sensor. Then a daemon is used to trigger reading from the sensor, processes the data and sends the data to the host.
 
 
+The kernel and the daemon code is also tested using unit tests. The test framework for the kernel is KUnit.
+
+
 The Project has the following **architecture**:
 ![Project Architecture drawio](https://github.com/user-attachments/assets/53045d79-9e91-48c0-9cfd-63eb37118312)
 
