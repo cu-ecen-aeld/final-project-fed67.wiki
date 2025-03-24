@@ -27,8 +27,6 @@ The project will run on a Raspberry Pi 3B.
 - driver implementation
 - Test frameworks for the kernel
 
-# Shared Material
-
 # Source Code Organization
 The project forlder has the following structure:
 - buildroot
