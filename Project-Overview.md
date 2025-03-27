@@ -44,7 +44,8 @@ The project forlder has the following structure:
 - test/daemon
 
 
-The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) .
+The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) . \
+All components are stored in a single repository.
 
 # Group Overview
 
