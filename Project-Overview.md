@@ -42,6 +42,9 @@ The project forlder has the following structure:
 
 The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) .
 
+# Shared Material
+I do not plan to use source code from the previous courses.
+
 # Group Overview
 
 fed67
