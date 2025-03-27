@@ -1,5 +1,5 @@
 # Overview
-The Project is a control unit for a themperature sensor. 
+The Project is a control unit for a themperature sensor (DS18B20). 
 The sensor send the themperature data to a Raspberry Pi, which processes it and sends the data to an external device.
 The system uses a Linux kernel module to interface with the sensor. Then a daemon is used to trigger reading from the sensor, processes the data and sends the data to the host.
 
@@ -12,7 +12,7 @@ The Project has the following **architecture**:
 
 
 # Target Build System
-The project will be run on a Raspberry Pi 3B.
+As build system buildroto is used. The hardware platform is the Raspberry Pi 3B.
 
 # Open Source Projects Used
 - Buidroot
