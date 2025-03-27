@@ -30,6 +30,10 @@ The project will run on a Raspberry Pi 3B.
 - driver implementation
 - Test frameworks for the kernel
 
+# Shared Material
+I do not plan to use source code from the previous courses.
+
+
 # Source Code Organization
 The project forlder has the following structure:
 - buildroot
@@ -41,9 +45,6 @@ The project forlder has the following structure:
 
 
 The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) .
-
-# Shared Material
-I do not plan to use source code from the previous courses.
 
 # Group Overview
 
