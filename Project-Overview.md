@@ -12,7 +12,7 @@ The Project has the following **architecture**:
 
 
 # Target Build System
-The project will run on a Raspberry Pi 3B.
+The project will be run on a Raspberry Pi 3B.
 
 # Open Source Projects Used
 - Buidroot
