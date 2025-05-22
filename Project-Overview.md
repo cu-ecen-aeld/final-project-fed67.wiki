@@ -12,10 +12,11 @@ The Project has the following **architecture**:
 
 
 # Target Build System
-As build system buildroto is used. The hardware platform is the Raspberry Pi 3B.
+As build system yocto is used. The hardware platform is the Raspberry Pi 3B.
 
 # Open Source Projects Used
-- Buidroot
+- Yocto
+- Yocto layers: openembedded and meta-raspberry-pi
 - Raspberry Pi
 - KUnit test framework
 
@@ -36,12 +37,12 @@ I do not plan to use source code from the previous courses.
 
 # Source Code Organization
 The project forlder has the following structure:
-- buildroot
-- src/kernel-module
-- src/daemon
-- host/src
-- test/kernel-module
-- test/daemon
+- poky
+- meta-openembedded
+- meta-raspberrypi
+- additional-layers/recipes-demon
+- additional-layers/recipes-onewire
+
 
 
 The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) . \
