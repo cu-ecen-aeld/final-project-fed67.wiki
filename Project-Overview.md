@@ -30,6 +30,8 @@ As build system yocto is used. The hardware platform is the Raspberry Pi 3B.
 - 1-Wire comunication protocol
 - driver implementation
 - Test frameworks for the kernel
+- Linux device tree
+- Interacting with a device specified in the device tree
 
 # Shared Material
 I do not plan to use source code from the previous courses.
