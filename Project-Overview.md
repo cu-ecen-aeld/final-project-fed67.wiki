@@ -49,9 +49,9 @@ The project forlder has the following structure:
 The directories contains the following code:
 - *poky*: Yocto sources
 - *meta-openembedded*, *meta-raspberrypi*: additional layers required for the raspberry pi and the graphical user inteface
-- additional-layers/recipes-demon: the receipe for the demon on the raspberry
-- additional-layers/recipes-onewire: the receipe for the onewire driver and the device tree overlay
-- client software: the interacting software on the external host to communicate with the embedded device
+- *additional-layers/recipes-demon*: the receipe for the demon on the raspberry
+- *additional-layers/recipes-onewire*: the receipe for the onewire driver and the device tree overlay
+- *client-software*: the interacting software on the external host to communicate with the embedded device
 
 The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) . \
 All components are stored in a single repository.
