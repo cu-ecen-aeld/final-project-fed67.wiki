@@ -47,8 +47,8 @@ The project forlder has the following structure:
 - client-software
 
 The directories contains the following code:
-- poky: Yocto sources
-- meta-openembedded, meta-raspberrypi: additional layers required for the raspberry pi and the graphical user inteface
+- *poky*: Yocto sources
+- *meta-openembedded*, *meta-raspberrypi*: additional layers required for the raspberry pi and the graphical user inteface
 - additional-layers/recipes-demon: the receipe for the demon on the raspberry
 - additional-layers/recipes-onewire: the receipe for the onewire driver and the device tree overlay
 - client software: the interacting software on the external host to communicate with the embedded device
