@@ -1,10 +1,8 @@
 # Overview
-The Project is a control unit for a themperature sensor (DS18B20). 
-The sensor send the themperature data to a Raspberry Pi, which processes it and sends the data to an external device.
-The system uses a Linux kernel module to interface with the sensor. Then a daemon is used to trigger reading from the sensor, processes the data and sends the data to the host.
-
-
-The kernel and the daemon code is also tested using unit tests. The test framework for the kernel is KUnit.
+The Project is a control unit for a temperature sensor (DS18B20). 
+The sensor send the temperature data to a Raspberry Pi, which processes it and sends the data to an external device.
+The system uses a Linux kernel module to interface with the sensor. Then a daemon is used to trigger reading from the sensor, processes the data and sends the data to the host.  
+For the external host there is a Python software written in QT to visualize the read temperatures and to do the network communication with the Raspberry Pi. 
 
 
 The Project has the following **architecture**:
@@ -29,7 +27,6 @@ As build system yocto is used. The hardware platform is the Raspberry Pi 3B.
 - sensors
 - 1-Wire comunication protocol
 - driver implementation
-- Test frameworks for the kernel
 - Linux device tree
 - Interacting with a device specified in the device tree
 
