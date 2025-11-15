@@ -17,6 +17,7 @@ The Video shows the following:
 The most difficult challanges were:
 - Setup Yocto for the raspberry
 - Implementing the 1-Wire communication. Especially configuring the 1-Wire pin as Pull-Up
+- Mating the timing contraints of the 1-Wire protocol of the sensor DS18B20 sensor
 - Graph plotting using QT
 
 # Lessons Learned
