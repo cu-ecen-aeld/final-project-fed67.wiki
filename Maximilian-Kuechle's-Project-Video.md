@@ -16,7 +16,7 @@ The Video shows the following:
 # Challenges
 The most difficult challanges were:
 - Setup Yocto for the raspberry
-- Implementing the 1-Wire communication. Especially configureing the 1-Wire pin as Pull-Up
+- Implementing the 1-Wire communication. Especially configuring the 1-Wire pin as Pull-Up
 - Graph plotting using QT
 
 # Lessons Learned
