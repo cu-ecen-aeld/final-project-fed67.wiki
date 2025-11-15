@@ -53,6 +53,9 @@ The directories contains the following code:
 The project sources are [here](https://github.com/cu-ecen-aeld/final-project-fed67) . \
 All components are stored in a single repository.
 
+# Student Video Demos
+[Video Wiki]( https://github.com/cu-ecen-aeld/final-project-fed67/wiki/Maximilian-Kuechle's-Project-Video )
+
 # Group Overview
 
 fed67
