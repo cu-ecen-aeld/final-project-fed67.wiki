@@ -2,7 +2,7 @@
 I did everything in the Project.
 
 # Video Outline
-
+See [Final Project Video]( https://youtu.be/ABmF3J-7lCU )
 
 The Video shows the following:
 - Showing the DS18B20 temperature sensor
